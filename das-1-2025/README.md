@@ -110,3 +110,127 @@ Essa abordagem promove alta testabilidade, flexibilidade e independência tecnol
 -   [Repositório do professor Walter Coan](https://github.com/waltercoan/das-1-2025-2-b)
 -   [Refactoring.Guru (Design Patterns)](https://refactoring.guru/pt-br/design-patterns)
 -   [Markdown Live Preview](https://markdownlivepreview.com/) - Ferramenta online para verificar a formatação de arquivos `.md`.
+
+# Design e Arquitetura de Software I – 2º Bimestre
+### Turma: 144-6BN
+
+
+## 10. Clean Architecture
+A **Clean Architecture** organiza o sistema em camadas independentes, mantendo as regras de negócio isoladas de detalhes técnicos como frameworks, bancos de dados ou interfaces.
+
+
+**Camadas principais:**
+- **Entities**: Regras de negócio essenciais, núcleo mais estável.
+- **Use Cases**: Fluxo de dados e lógica específica da aplicação.
+- **Interface Adapters**: Adaptam dados e comunicação entre domínio e tecnologias externas.
+- **Frameworks & Drivers**: Banco de dados, UI, APIs, ferramentas e frameworks.
+
+
+Essa abordagem aumenta a testabilidade, reduz acoplamento e garante maior longevidade ao sistema.
+
+
+---
+
+
+## 11. Domain-Driven Design (DDD)
+O **DDD** coloca o domínio no centro do desenvolvimento, reforçando a colaboração entre especialistas e desenvolvedores.
+
+
+**Conceitos fundamentais:**
+- **Entities**: Objetos com identidade.
+- **Value Objects**: Definidos apenas por seus atributos.
+- **Aggregates**: Conjunto de entidades mantidas de forma consistente.
+- **Aggregate Root**: Entrada oficial para o agregado.
+- **Repositories**: Acesso abstrato a agregados.
+- **Domain Events**: Comunicados de eventos importantes no domínio.
+- **Bounded Contexts**: Áreas com modelos e regras independentes.
+
+
+O objetivo é alinhar o software ao negócio e garantir clareza no modelo.
+
+
+---
+
+
+## 12. Microsserviços
+Arquitetura baseada em serviços pequenos, independentes e implantáveis separadamente.
+
+
+**Características:**
+- Cada serviço representa um domínio específico.
+- Mantém seu próprio banco ou armazenamento.
+- Comunicação via **REST**, mensageria ou filas.
+- Escalabilidade e deploy independentes.
+- Requer forte observabilidade (logs, métricas, tracing).
+
+
+Oferece flexibilidade, mas aumenta a complexidade operacional.
+
+
+---
+
+
+## 13. APIs e Integração
+APIs padronizam e garantem comunicação segura entre sistemas.
+
+
+**Principais pontos:**
+- **REST** baseado em recursos e HTTP.
+- Formatos: **JSON**, **XML**.
+- **Versionamento** para manter compatibilidade.
+- Autenticação e autorização: **JWT**, **OAuth2**.
+
+
+APIs bem projetadas tornam o sistema escalável e confiável.
+
+
+---
+
+
+## 14. Containers e Docker
+O Docker cria ambientes isolados, reproduzíveis e portáveis.
+
+
+**Conceitos essenciais:**
+- **Imagens**: Templates com dependências.
+- **Containers**: Execução das imagens.
+- **Dockerfile**: Script para construir imagens.
+- **Docker Compose**: Orquestra múltiplos containers.
+
+
+Reduz inconsistências entre ambientes e facilita a entrega contínua.
+
+
+---
+
+
+## 15. Integração Contínua e Entrega Contínua (CI/CD)
+Automação do ciclo de desenvolvimento para entregas rápidas e confiáveis.
+
+
+**Elementos principais:**
+- Pipelines automatizados (build → testes → deploy).
+- Builds consistentes e reprodutíveis.
+- Testes integrados ao pipeline.
+- Deploy frequente e com menor risco.
+- Ferramentas: **GitHub Actions**, **GitLab CI**, **Jenkins**.
+
+
+---
+
+
+## 16. Monitoramento e Observabilidade
+Essenciais para sistemas distribuídos e microsserviços.
+
+
+**Abrangência:**
+- Logs estruturados.
+- Métricas: CPU, memória, latência, erros.
+- Tracing distribuído.
+- Dashboards e alertas.
+
+
+Essas práticas facilitam a identificação e análise de problemas em produção.
+
+
+- OpenTelemetry – Observabilidade moderna
